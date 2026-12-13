@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -1177,6 +1177,8 @@ body:not(.is-authenticated):has(#page-home.active) .topbrand-title{font-family:'
 #page-usmle .msh-usmle-card{min-width:0}
 @media(max-width:768px){#page-usmle .tabs{display:flex;overflow-x:auto;flex-wrap:nowrap;gap:7px;padding-bottom:8px;scrollbar-width:thin}#page-usmle .tabs .tab{white-space:nowrap;flex-shrink:0}#page-usmle .pagehead{align-items:flex-start}}
 </style>
+<link rel="stylesheet" href="assets/medspace-v2.css">
+<link rel="stylesheet" href="assets/workspace.css">
 </head>
 <body>
 <style>
@@ -1213,7 +1215,7 @@ body:not(.is-authenticated):has(#page-home.active) .topbrand-title{font-family:'
 <div class="authback" id="authBack" role="dialog" aria-modal="true" aria-labelledby="authTitle">
   <div class="authbox">
     <button class="authclose" id="authClose" type="button" aria-label="إغلاق">×</button>
-    <h2 id="authTitle">تسجيل الدخول</h2>
+    <h2 id="authTitle">Log in</h2>
     <p id="authDescription">ادخل إلى مساحة الدراسة الخاصة بك أو أنشئ حساباً جديداً عبر Supabase Auth.</p>
     <form id="authForm">
       <label for="authEmail">البريد الإلكتروني</label>
@@ -1265,14 +1267,14 @@ body:not(.is-authenticated):has(#page-home.active) .topbrand-title{font-family:'
       <span class="navbadge">NK</span>
     </button><button data-page="sources">
       <span class="navicon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="7" y1="8" x2="17" y2="8"/><line x1="7" y1="12" x2="17" y2="12"/><line x1="7" y1="16" x2="12" y2="16"/></svg></span>
-      <span class="navtext">مصادر تعليمية أخرى</span>
+      <span class="navtext">Additional Resources</span>
     </button><button data-page="lectures">
       <span class="navicon"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
       <span class="navtext">Academic Library</span>
     </button><button type="button" data-page="books"><span class="navicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 4.5h7v15H3zM10 6h7v13h-7zM17 8h4v11h-4z"/></svg></span><span class="navtext">Medical Books</span></button><button data-page="anatomy3d"><span class="navicon"><svg viewBox="0 0 24 24"><path d="M12 2 3 7v10l9 5 9-5V7L12 2zM3 7l9 6 9-6M12 13v9"/></svg></span><span class="navtext">Anatomy 3D Atlas</span><span class="navbadge">3D</span></button></div></details><details class="msh-nav-group" data-msh-nav-group="tools"><summary>STUDY TOOLS<span aria-hidden="true">⌄</span></summary><div class="msh-nav-sub"><button data-page="flashcards">
       <span class="navicon"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg></span>
       <span class="navtext">Flashcards</span>
-    </button><button data-page="review"><span class="navicon"><svg viewBox="0 0 24 24"><path d="M4 17l5-5 4 3 7-8M14 7h6v6"/></svg></span><span class="navtext">مركز المراجعة الذكية</span></button><button data-page="focus"><span class="navicon"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 13V8M10 2h4"/></svg></span><span class="navtext">جلسة التركيز</span></button><button data-page="planner"><span class="navicon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18M8 14h3M13 14h3"/></svg></span><span class="navtext">Study Planner</span></button><button data-page="mistakes"><span class="navicon"><svg viewBox="0 0 24 24"><path d="M4 20h16M6 16l10-10 3 3-10 10-4 1z"/></svg></span><span class="navtext">Mistakes Notebook</span></button><button data-page="bookmarks"><span class="navicon"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></span><span class="navtext">Smart Bookmarks</span></button><button data-page="ai">
+    </button><button data-page="review"><span class="navicon"><svg viewBox="0 0 24 24"><path d="M4 17l5-5 4 3 7-8M14 7h6v6"/></svg></span><span class="navtext">Smart Review Center</span></button><button data-page="focus"><span class="navicon"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 13V8M10 2h4"/></svg></span><span class="navtext">Focus Session</span></button><button data-page="planner"><span class="navicon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18M8 14h3M13 14h3"/></svg></span><span class="navtext">Study Planner</span></button><button data-page="mistakes"><span class="navicon"><svg viewBox="0 0 24 24"><path d="M4 20h16M6 16l10-10 3 3-10 10-4 1z"/></svg></span><span class="navtext">Mistakes Notebook</span></button><button data-page="bookmarks"><span class="navicon"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></span><span class="navtext">Smart Bookmarks</span></button><button data-page="ai">
       <span class="navicon"><svg viewBox="0 0 24 24"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 16.8l-6.2 4.5 2.4-7.4L2 9.4h7.6L12 2z"/></svg></span>
       <span class="navtext">المساعد الدراسي AI</span>
     </button></div></details><details class="msh-nav-group" data-msh-nav-group="personal"><summary>MY SPACE<span aria-hidden="true">⌄</span></summary><div class="msh-nav-sub"><button data-page="mylibrary">
@@ -1281,7 +1283,7 @@ body:not(.is-authenticated):has(#page-home.active) .topbrand-title{font-family:'
     </button><button data-page="progress">
       <span class="navicon"><svg viewBox="0 0 24 24"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></span>
       <span class="navtext">Progress & Analytics</span>
-    </button><button data-page="profile"><span class="navicon"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span><span class="navtext">حسابي والخصوصية</span></button><button data-page="community">
+    </button><button data-page="profile"><span class="navicon"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span><span class="navtext">Account & Privacy</span></button><button data-page="community">
       <span class="navicon"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/></svg></span>
       <span class="navtext">Medical Community</span>
     </button></div></details></nav>
@@ -1315,7 +1317,7 @@ body:not(.is-authenticated):has(#page-home.active) .topbrand-title{font-family:'
       <button class="iconbtn" data-action="quick-search" title="البحث الأكاديمي الشامل"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></button>
       <button class="iconbtn" data-page="mylibrary" title="مكتبتي الخاصة"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></button>
       <button class="iconbtn" data-page="progress" title="تحليلات الأداء"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></button>
-      <button class="auth-pill" id="topAuthBtn" data-action="open-auth"><span id="topAuthText">تسجيل الدخول</span></button>
+      <button class="auth-pill" id="topAuthBtn" data-action="open-auth"><span id="topAuthText">Log in</span></button>
       <button type="button" class="msh-staff-shortcut" data-page="admin" hidden>Content Management</button>
     </div>
   </header>
@@ -1331,8 +1333,8 @@ body:not(.is-authenticated):has(#page-home.active) .topbrand-title{font-family:'
         <div class="msh-guest-hero">
           <div class="msh-guest-copy">
             <span class="msh-eyebrow"><span class="msh-live-dot" aria-hidden="true"></span> YOUR COMPLETE MEDICAL LEARNING SPACE</span>
-            <h1>Medicine, made <em>simpler.</em></h1>
-            <p>Everything you need to learn medicine with clarity. Explore trusted learning sources, organize your studies, and practice at your own pace.</p>
+            <h1>Your USMLE journey, <em>organized.</em></h1>
+            <p>Explore medical learning resources, practice questions and study tools for USMLE Step 1, Step 2 CK and Step 3.</p>
             <div class="msh-guest-actions">
               <button type="button" class="btn primary" data-page="catalog">Start learning free <span aria-hidden="true">→</span></button>
               <button type="button" class="btn outline" id="mshExploreBtn">Explore more <span aria-hidden="true">↓</span></button>
@@ -1347,7 +1349,8 @@ body:not(.is-authenticated):has(#page-home.active) .topbrand-title{font-family:'
           <div><strong id="mshGuestLectures">—</strong><span>Published lectures</span></div>
           <div><strong id="mshGuestQuestions">—</strong><span>Practice questions</span></div>
         </div>
-        <section id="mshExploreMore" class="msh-explore-section" aria-labelledby="mshExploreTitle">
+        <section class="msv2-paths" aria-label="USMLE learning pathways"><h2>USMLE learning pathways</h2><p>Explore the existing USMLE Center by exam stage.</p><div class="msv2-grid"><button class="msv2-path" type="button" data-page="usmle"><strong>Step 1</strong><small>Foundational sciences and organ systems</small><span>Open USMLE Center &rarr;</span></button><button class="msv2-path" type="button" data-page="usmle"><strong>Step 2 CK</strong><small>Clinical knowledge and patient care</small><span>Open USMLE Center &rarr;</span></button><button class="msv2-path" type="button" data-page="usmle"><strong>Step 3</strong><small>Clinical management and decision-making</small><span>Open USMLE Center &rarr;</span></button></div></section>
+<section id="mshExploreMore" class="msh-explore-section" aria-labelledby="mshExploreTitle">
           <div class="msh-section-heading">
             <div><span class="msh-eyebrow">EXPLORE MORE</span><h2 id="mshExploreTitle">Your learning space, thoughtfully organized.</h2><p>Choose where to begin. Every resource is just a few steps away.</p></div>
           </div>
@@ -1479,7 +1482,7 @@ body:not(.is-authenticated):has(#page-home.active) .topbrand-title{font-family:'
         </div>
         <div class="catalogcard" data-page="sources" style="border-top:4px solid #6E92F2">
           <span class="tag">04 · SUPPLEMENTARY</span>
-          <h3 style="margin-top:8px;font-size:15.5px">مصادر تعليمية أخرى</h3>
+          <h3 style="margin-top:8px;font-size:15.5px">Additional Resources</h3>
           <p>مراجع AMBOSS وPathoma وSketchy والمصادر المساندة؛ لكل مصدر رئيسي قسمه المستقل.</p>
           <div class="cardfoot" style="margin-top:12px"><span style="color:var(--blue);font-weight:800">تصفح المصادر ←</span></div>
         </div>
@@ -1684,14 +1687,14 @@ body:not(.is-authenticated):has(#page-home.active) .topbrand-title{font-family:'
       <div class="pagehead">
         <div>
           <div class="eyebrow">SUPPLEMENTARY MEDICAL RESOURCES</div>
-          <h1>مصادر تعليمية أخرى</h1>
+          <h1>Additional Resources</h1>
           <p>مراجع ومنصات رديفة (AMBOSS, UWorld, Pathoma, Sketchy, First Aid) مرتبطة بالموضوعات والأسئلة.</p>
         </div>
       </div>
       <div class="toolbar">
         <input class="field search" id="sourceSearch" placeholder="ابحث في المصادر التعليمية...">
         <select class="field" id="sourceTypeFilter">
-          <option value="all">كل الأنواع</option>
+          <option value="all">All types</option>
           <option>Question Resource</option>
           <option>Video Course</option>
           <option>Reference</option>
@@ -1712,9 +1715,9 @@ body:not(.is-authenticated):has(#page-home.active) .topbrand-title{font-family:'
       <div class="msh-academic-switch" role="navigation" aria-label="Academic library sections"><button type="button" class="msh-library-tab active" data-page="lectures" aria-current="page">Lectures &amp; PDFs</button><button type="button" class="msh-library-tab" data-page="books">Medical books &amp; references</button></div>
       <div class="toolbar">
         <input class="field search" id="lectureSearch" placeholder="ابحث عن محاضرة، مادة، أو موضوع...">
-        <select class="field" id="lectureFilter"><option value="all">كل المواد</option></select>
+        <select class="field" id="lectureFilter"><option value="all">All subjects</option></select>
         <select class="field" id="lectureTypeFilter">
-          <option value="all">كل الأنواع</option>
+          <option value="all">All types</option>
           <option>PDF</option>
           <option>Video</option>
           <option>Slide deck</option>
@@ -1743,23 +1746,23 @@ body:not(.is-authenticated):has(#page-home.active) .topbrand-title{font-family:'
       </div>
       <div class="toolbar">
         <input class="field search" id="questionSearch" placeholder="ابحث في السيناريوهات السريرية (Clinical Vignettes)...">
-        <select class="field" id="questionSubjectFilter"><option value="all">كل المواد والأنظمة</option></select>
+        <select class="field" id="questionSubjectFilter"><option value="all">All subjects and systems</option></select>
         <select class="field" id="questionDifficultyFilter">
-          <option value="all">كل مستويات الصعوبة</option>
+          <option value="all">All difficulty levels</option>
           <option value="Easy">Easy</option>
           <option value="Medium">Medium</option>
           <option value="Hard">Hard</option>
         </select>
         <select class="field" id="mshQuizLimit" aria-label="عدد أسئلة الجلسة">
-          <option value="all">جميع الأسئلة المطابقة</option>
-          <option value="5">5 أسئلة</option>
-          <option value="10">10 أسئلة</option>
-          <option value="20">20 سؤالًا</option>
+          <option value="all">All matching questions</option>
+          <option value="5">5 questions</option>
+          <option value="10">10 questions</option>
+          <option value="20">20 questions</option>
         </select>
       </div>
       <div class="msh-exam-toolbar" aria-label="أدوات جلسة الاختبار">
         <div><strong>جلسة الاختبار</strong><span id="mshExamHint">يمكنك تعديل الاختيارات في الوضع المؤقّت قبل إنهاء الجلسة.</span></div>
-        <button class="btn outline" type="button" data-action="new-test">بدء جلسة جديدة</button>
+        <button class="btn outline" type="button" data-action="new-test">Start new session</button>
       </div>
       <div class="questionlayout">
         <div class="questionbox">
@@ -1778,7 +1781,7 @@ body:not(.is-authenticated):has(#page-home.active) .topbrand-title{font-family:'
           </div>
         </div>
         <aside class="qnav">
-          <h3>خريطة الأسئلة</h3>
+          <h3>Question navigator</h3>
           <div class="qnums" id="qnums"></div>
           <div class="divider"></div>
           <div style="display:flex;justify-content:space-between;font-size:11px;color:var(--muted)">
@@ -1801,7 +1804,7 @@ body:not(.is-authenticated):has(#page-home.active) .topbrand-title{font-family:'
         </div>
         <button class="btn outline" data-action="add-personal-card">＋ بطاقة خاصة لمكتبتي</button>
       </div>
-      <div class="msh-v10-study-toolbar"><select id="mshV10FlashFilter" aria-label="اختيار مادة البطاقات"><option value="all">كل المواد</option></select><select id="mshV10FlashDue" aria-label="اختيار وضع المراجعة"><option value="all">كل البطاقات</option><option value="due">البطاقات المستحقة</option></select><span class="tag">تذكّر نشط · Active Recall</span></div>
+      <div class="msh-v10-study-toolbar"><select id="mshV10FlashFilter" aria-label="اختيار مادة البطاقات"><option value="all">All subjects</option></select><select id="mshV10FlashDue" aria-label="اختيار وضع المراجعة"><option value="all">All cards</option><option value="due">Due cards</option></select><span class="tag">تذكّر نشط · Active Recall</span></div>
       <div class="layout2">
         <div class="panel">
           <div class="msh-v10-card-progress"><i id="mshV10FlashProgress"></i></div>
@@ -1814,19 +1817,19 @@ body:not(.is-authenticated):has(#page-home.active) .topbrand-title{font-family:'
               <div class="flashcard-face flashcard-front">
                 <span class="fclabel" id="fcLabel">QUESTION</span>
                 <h2 id="fcText"></h2>
-                <p id="fcHint">اضغط على البطاقة لإظهار الإجابة</p>
+                <p id="fcHint">Tap the card to reveal the answer</p>
               </div>
               <div class="flashcard-face flashcard-back" aria-hidden="true">
                 <span class="fclabel">ANSWER</span>
                 <h2 id="fcBackText"></h2>
-                <p>اضغط على البطاقة للعودة إلى السؤال</p>
+                <p>Tap the card to return to the question</p>
               </div>
             </div>
           </div>
           <div class="msh-v10-card-tip"><span>اضغط البطاقة لعرض الإجابة</span><span>Space · ← →</span></div>
           <div class="flashactions">
-            <button class="btn outline" data-action="fc-prev">السابق</button>
-            <button class="btn outline" data-action="fc-next">التالي</button>
+            <button class="btn outline" data-action="fc-prev">Previous</button>
+            <button class="btn outline" data-action="fc-next">Next</button>
           </div>
           <div class="divider"></div>
           <div class="flashactions">
@@ -1837,7 +1840,7 @@ body:not(.is-authenticated):has(#page-home.active) .topbrand-title{font-family:'
           </div>
         </div>
         <div class="panel">
-          <h3>إحصاءات التكرار المتباعد</h3>
+          <h3>Spaced repetition statistics</h3>
           <p class="msh-v10-studynote">استرجع الإجابة من الذاكرة أولًا، ثم اقلب البطاقة واختر مستوى تذكرك. سجلات الطلاب المسجلين ترتبط بحسابهم عند سماح Supabase بالمزامنة.</p>
           <p class="panel-sub">تحديد فترات المراجعة وفق مدى التذكر</p>
           <div class="stats" style="grid-template-columns:repeat(2,1fr);margin:0">
@@ -1858,7 +1861,7 @@ body:not(.is-authenticated):has(#page-home.active) .topbrand-title{font-family:'
         <div class="msh-chat-top">
           <div class="msh-chat-identity">
             <div class="msh-chat-avatar" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2v3m0 14v3M2 12h3m14 0h3M4.9 4.9l2.2 2.2m9.8 9.8 2.2 2.2m0-14.2-2.2 2.2M7.1 16.9l-2.2 2.2"/><rect x="7" y="7" width="10" height="10" rx="3"/></svg></div>
-            <div><h1>المساعد الدراسي</h1><p>اسأل بحرّية أو أكمل حديثك؛ الأدوات اختيارية.</p></div>
+            <div><h1>Study Assistant</h1><p>اسأل بحرّية أو أكمل حديثك؛ الأدوات اختيارية.</p></div>
           </div>
           <div class="msh-chat-topactions">
             <button type="button" id="mshAiNewChat" class="msh-chat-quiet" title="محادثة جديدة">محادثة جديدة</button>
@@ -1897,7 +1900,7 @@ body:not(.is-authenticated):has(#page-home.active) .topbrand-title{font-family:'
     <section class="page" id="page-bookmarks"><div class="pagehead"><div><h1>Smart Bookmarks</h1><p>روابط وموضوعات ترغب بالعودة إليها.</p></div></div><div id="msh-bookmarks" class="msh-tool"></div></section>
 
     <section class="page" id="page-books">
-      <div class="pagehead"><div><span class="tag">MEDICAL REFERENCE LIBRARY</span><h1>مكتبة الكتب الطبية</h1><p>كتب ومراجع متاحة للجميع للقراءة. حفظ الكتب في مكتبتي يتطلب تسجيل الدخول.</p></div></div>
+      <div class="pagehead"><div><span class="tag">MEDICAL REFERENCE LIBRARY</span><h1>Medical Books</h1><p>كتب ومراجع متاحة للجميع للقراءة. حفظ الكتب في مكتبتي يتطلب تسجيل الدخول.</p></div></div>
       <div class="msh-academic-switch" role="navigation" aria-label="Academic library sections"><button type="button" class="msh-library-tab" data-page="lectures">Lectures &amp; PDFs</button><button type="button" class="msh-library-tab active" data-page="books" aria-current="page">Medical books &amp; references</button></div>
       <div class="toolbar"><input class="field search" id="mshBookSearch" placeholder="ابحث باسم الكتاب أو المؤلف أو المادة..." oninput="mshRenderBooks()"><select class="field" id="mshBookSubject" onchange="mshRenderBooks()"><option value="">All subjects</option></select></div>
       <div class="msh-books-grid" id="mshBooksGrid"></div>
@@ -1905,17 +1908,17 @@ body:not(.is-authenticated):has(#page-home.active) .topbrand-title{font-family:'
 
     <!-- SMART REVIEW CENTER: per-account learning data, no fake cloud insights -->
     <section class="page" id="page-review">
-      <div class="pagehead"><div><span class="eyebrow">PERSONAL LEARNING INTELLIGENCE</span><h1>مركز المراجعة الذكية</h1><p>خطة مراجعة مبنية على إجاباتك وأخطائك وبطاقاتك في هذا الحساب، دون بيانات افتراضية مضللة.</p></div><button class="btn outline" data-page="questions">اختبر نفسك</button></div>
+      <div class="pagehead"><div><span class="eyebrow">PERSONAL LEARNING INTELLIGENCE</span><h1>Smart Review Center</h1><p>خطة مراجعة مبنية على إجاباتك وأخطائك وبطاقاتك في هذا الحساب، دون بيانات افتراضية مضللة.</p></div><button class="btn outline" data-page="questions">اختبر نفسك</button></div>
       <div id="mshReviewContent" aria-live="polite"></div>
     </section>
     <!-- FOCUS TIMER: runs only while the page is open -->
     <section class="page" id="page-focus">
-      <div class="pagehead"><div><span class="eyebrow">DEEP WORK & RETENTION</span><h1>جلسة التركيز</h1><p>جلسات زمنية مرنة مع تسجيل إنجازك على الجهاز وربطه بلوحة نشاطك.</p></div><button class="btn outline" data-page="planner">خطتي الدراسية</button></div>
+      <div class="pagehead"><div><span class="eyebrow">DEEP WORK & RETENTION</span><h1>Focus Session</h1><p>جلسات زمنية مرنة مع تسجيل إنجازك على الجهاز وربطه بلوحة نشاطك.</p></div><button class="btn outline" data-page="planner">خطتي الدراسية</button></div>
       <div id="mshFocusContent"></div>
     </section>
     <!-- PRIVACY / ACCOUNT SPACE -->
     <section class="page" id="page-profile">
-      <div class="pagehead"><div><span class="eyebrow">ACCOUNT & DATA CONTROLS</span><h1>حسابي والخصوصية</h1><p>معلومات الجلسة، حالة المزامنة، وبيانات الدراسة المحفوظة محليًا.</p></div></div>
+      <div class="pagehead"><div><span class="eyebrow">ACCOUNT & DATA CONTROLS</span><h1>Account & Privacy</h1><p>معلومات الجلسة، حالة المزامنة، وبيانات الدراسة المحفوظة محليًا.</p></div></div>
       <div id="mshProfileContent"></div>
     </section>
 
@@ -2514,7 +2517,7 @@ function setAuthModalMode(nextMode) {
     : 'أدخل بريدك الإلكتروني وكلمة المرور للدخول إلى مساحة الدراسة الخاصة بك.';
   $('#authSubmit').textContent = isSignup ? 'إنشاء الحساب' : 'دخول';
   $('#authSwitch').innerHTML = isSignup
-    ? 'لديك حساب بالفعل؟ <button type="button" id="toggleSignup">تسجيل الدخول</button>'
+    ? 'لديك حساب بالفعل؟ <button type="button" id="toggleSignup">Log in</button>'
     : 'ليس لديك حساب؟ <button type="button" id="toggleSignup">إنشاء حساب جديد</button>';
   $('#toggleSignup').onclick = () => setAuthModalMode(isSignup ? 'signin' : 'signup');
   $('#authStatus').textContent = '';
@@ -3584,7 +3587,7 @@ function renderLectures() {
   const f = $('#lectureFilter')?.value || 'all';
   const t = $('#lectureTypeFilter')?.value || 'all';
 
-  $('#lectureFilter').innerHTML = '<option value="all">كل المواد</option>' + subjectOptions(f);
+  $('#lectureFilter').innerHTML = '<option value="all">All subjects</option>' + subjectOptions(f);
 
   const list = lectures.filter(l => mshIsPublished(l) && (l.title + ' ' + l.subject + ' ' + (l.topic || '')).toLowerCase().includes(q) && (f === 'all' || l.subject === f) && (t === 'all' || l.type === t));
   $('#lectureList').innerHTML = list.map(l => `
@@ -3934,7 +3937,7 @@ function renderQuestion() {
 
   const sf = $('#questionSubjectFilter');
   if (sf && sf.options.length !== subjects.filter(s=>mshIsPublished(s)).length + 1) {
-    sf.innerHTML = '<option value="all">كل المواد</option>' + subjectOptions(activeQuestionSubject);
+    sf.innerHTML = '<option value="all">All subjects</option>' + subjectOptions(activeQuestionSubject);
   }
 
   $('#qcounter').textContent = `Question ${qIndex + 1} of ${list.length}`;
@@ -4737,7 +4740,7 @@ function showModalForm(type) {
             <option value="usmle">USMLE Center (المركز الرئيسي)</option>
             <option value="bb">Boards & Beyond (B&B)</option>
             <option value="ninja">Ninja Nerd (NK)</option>
-            <option value="sources">مصادر تعليمية أخرى</option>
+            <option value="sources">Additional Resources</option>
           </select>
         </div>
         <div class="formgroup">
@@ -6668,7 +6671,7 @@ function mshRenderReviewCenter(){
   host.innerHTML=`
     <div class="msh-review-hero"><div><span class="msh-v10-kicker">YOUR NEXT BEST STUDY ACTION</span><h2>${weak.length?'راجع '+esc(weak[0].name)+' الآن':'ابدأ بالممارسة للحصول على توصيات دقيقة'}</h2><p>${weak.length?'المادة الأقل دقة في إجاباتك المسجلة على هذا الجهاز. خطتك تتحسن تلقائيًا مع كل جلسة.':'سنحلّل أدائك الفعلي من الإجابات والبطاقات دون اختلاق معلومات أو نتائج.'}</p></div><button type="button" class="btn" data-page="questions">فتح بنك الأسئلة</button></div>
     <div class="msh-elite-metrics">
-      <div class="msh-elite-metric"><span>البطاقات المستحقة</span><strong>${due.length}</strong><small>جاهزة للمراجعة الآن</small></div>
+      <div class="msh-elite-metric"><span>Due cards</span><strong>${due.length}</strong><small>جاهزة للمراجعة الآن</small></div>
       <div class="msh-elite-metric"><span>أخطاء تحتاج متابعة</span><strong>${openMistakes.length}</strong><small>من دفتر أخطائك</small></div>
       <div class="msh-elite-metric"><span>المواد التي تدربت عليها</span><strong>${grouped.size}</strong><small>من الإجابات المتاحة على الجهاز</small></div>
       <div class="msh-elite-metric"><span>إنجاز هدف اليوم</span><strong>${complete}%</strong><small>${qToday} أسئلة · ${cToday} بطاقات</small></div>
@@ -7947,5 +7950,6 @@ if(document.readyState!=='loading'){mshRenderExamSidebar();}else document.addEve
   window.addEventListener('msh-auth-updated',sync);
 })();
 </script>
+<script src="assets/workspace.js" defer></script>
 </body>
 </html>
